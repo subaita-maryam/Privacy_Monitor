@@ -19,7 +19,7 @@ The tool includes a predefined list of trusted apps, including:
 
 - Video/audio conferencing: Zoom, Microsoft Teams, Skype
 - Browsers: Google Chrome, Firefox, Chromium (for web-based apps)
-- Social/messaging apps: WhatsApp, Messenger, IMO, Viber, Telegram, Discord
+- Social/messaging apps: WhatsApp, Messenger, IMO, Viber, Telegram, Discord etc.
 - Webcam apps: Cheese, OBS Studio
 
 You can customize this list inside `privacy_monitor.py`.
